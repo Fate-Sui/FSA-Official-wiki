@@ -175,7 +175,7 @@ Moreover, the ritual process is very painful, where the soul of the person perfo
     <h3>Biodata:</h3>
     <ul>
       <li>Classification : human, demon, The End, vessel of Azathoth</li>
-      <li>Age    : 23</li>
+      <li>Age    : 23 years old</li>
       <li>Sex    : female, genderless</li>
       <li>Tall   : 189 cm</li>
       <li>Weight : 70,8 kg</li>
@@ -262,7 +262,7 @@ Natsugo is known to have mastered Spirition mode, up to Spirition Max. And while
   <h3>Biodata:</h3>
   <ul>
     <li>Classification : human, spirit tamer</li>
-    <li>Age : 33</li>
+    <li>Age : 33 years old</li>
     <li>Sex : male</li>
     <lI>Tall : 185 cm</lI>
     <li>Weight : 83 kg</li>
@@ -292,7 +292,7 @@ Wataru rarely appears in combat, even though he has mastered Spirition mode whic
   <h3>Biodata:</h3>
   <ul>
     <li>Classification : angel, pure spirit, terralord</li>
-    <li>Age : 700.000</li>
+    <li>Age : 700.000 years old</li>
     <li>Sex : male, genderless</li>
     <lI>Tall : 200 cm</lI>
     <li>Weight : unknown</li>
@@ -373,7 +373,7 @@ Before his reincarnation as a demon, Azathoth was an abstract, irregular entity.
   <h3>Biodata:</h3>
   <ul>
     <li>Classification : human, spirit tamer</li>
-    <li>Age : 27</li>
+    <li>Age : 27 years old</li>
     <li>Sex : male</li>
     <lI>Tall : 184 cm</lI>
     <li>Weight : 68 kg</li>
@@ -416,7 +416,7 @@ Razor himself has mastered Spirition mode, turning his comb into a long sword, i
   <h3>Biodata:</h3>
   <ul>
     <li>Classification : human, spirit tamer</li>
-    <li>Age : 35</li>
+    <li>Age : 35 years old</li>
     <li>Sex : male</li>
     <lI>Tall : 193 cm</lI>
     <li>Weight : 57 kg</li>
@@ -436,7 +436,7 @@ Razor himself has mastered Spirition mode, turning his comb into a long sword, i
   <h3>Biodata:</h3>
   <ul>
     <li>Classification : human, spirit tamer</li>
-    <li>Age : 20</li>
+    <li>Age : 20 years old</li>
     <li>Sex : male</li>
     <lI>Tall : 179 cm</lI>
     <li>Weight : 65 kg</li>
@@ -501,7 +501,7 @@ Furthermore, Izuna is also extremely dangerous in combat. Coupled with his Anti-
   <h3>Biodata:</h3>
   <ul>
     <li>Classification : fallen angel</li>
-    <li>Age : unknown</li>
+    <li>Age : 2000+ years old</li>
     <li>Sex : male, genderless</li>
     <lI>Tall : 207 cm</lI>
     <li>Weight : unknown</li>
