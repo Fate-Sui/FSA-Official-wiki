@@ -86,7 +86,7 @@
     page.hidden = true;
     const nodes = groups[c.id] || [];
     const title = el('h1', '', c.name);
-    const back = el('a', 'back', 'Kembali ke daftar karakter');
+    const back = el('a', 'back', 'Back to characters list');
     back.href = '#characters';
 
     const table = el('table');
@@ -100,7 +100,7 @@
 
     const profile = el('div', 'profile');
     const info = el('div');
-    info.append(list ? table : el('p', '', 'Biodata belum ditulis.'));
+    info.append(list ? table : el('p', '', 'Not available.'));
     profile.append(info, frame('full', `images/${c.id}-full.png`, c.name + ' full body', 'Gambar menyusul'));
 
     // Sisanya: biografi, kutipan, dan kekuatan
