@@ -488,7 +488,7 @@ Izuna leads the Deavoric group in the shadows. Even though the world knows they 
 <p><i>"Demons can become humans. And humans can also become demons."</i></p>
 
 <h3>Power, Ability, Stats:</h3>
-<p>Izuna possesses a speed that can reach 900,000 million the speed of light, and a kicking and punching force that can reach 3,000 tons.</p>
+<p>Izuna possesses a speed that can reach 900,000 million times the speed of light, and a kicking and punching force that can reach 3,000 tons.</p>
 <p>zuna possesses an ability called <strong>Anti-Perception</strong>. It's a very dangerous illusion ability, as it doesn't just affect the target's imagination, but can also create a alternative reality. Izuna himself claimed that his illusions could deceive the gods. This was because his illusions were unpredictable, and the target would be unable to distinguish between illusion and reality. That's why this ability is called Anti-Perception, because it bypasses the duality between reality and illusion.
 
 Furthermore, Izuna is also extremely dangerous in combat. Coupled with his Anti-Perception abilities, he feels impossible to defeat. Or rather, his opponents never actually fight with Izuna...</p>
