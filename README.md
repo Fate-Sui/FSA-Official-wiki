@@ -209,7 +209,7 @@ Despite having the essence of death, Marsha actually uses her demonic essence mo
 
 Marsha's greatest potential was seen when she once survived the infinite void unleashed by Gerry. It was no ordinary void, it was a void that swallowed so many worlds into endless destruction. And Marsha was still able to survive, even tearing the void apart.
 
-Marsha was also chosen as the wielder and vessel of the <strong>Endless Void Core</strong>, the core of the entire concept of chaos that exists throughout the world. Allowing Marsha to create all sorts of havoc across the universe. However, Marshall won't use it for that.</p>
+Marsha was also chosen as the wielder and vessel of the <strong>Endless Void Core</strong>, the core of the entire concept of chaos that exists throughout the world. Allowing Marsha to create all sorts of havoc across the universe. However, Marsha won't use it for that.</p>
 <p>Up to this point, Marsha has been able to master Spirition Max mode which focuses on the death essence.</p>
     
   </section>
@@ -239,7 +239,7 @@ Natsugo later met Jezz. After Jezz explained what had happened, Natsugo was inst
 
 <p>Natsugo went through difficult times because he was part of the Soul Association while still having to work as a police officer. He even reached his lowest point in life, which made him almost give up on the ideology of justice that Wataru had passed down to him. Yet, Natsugo kept bouncing back; with encouragement from his friends and mentor, he proved that even if he falls, as long as he has hands and feet, and as long as Natsugo has hope, he will rise again.
 
-His journey continued until he finally met his other self, Marshall. As different individuals united by fate, Natsugo and Marshall would face every incoming threat together.
+His journey continued until he finally met his other self, Marsha. As different individuals united by fate, Natsugo and Marshall would face every incoming threat together.
 
 Compared to Marsha, who inherited Azathoth's essence of death, Natsugo inherited Azathoth's demonic essence, and this affects their fighting styles. Natsugo tends to rely more on physical prowess and brute force attacks. Though he occasionally uses his revolver, the key to his fighting style lies in physical strength and a head-on approach. And compared to Marsha, who has a cold personality, Natsugo is much more open, cheerful, and comes across as somewhat unstable. He is indeed too kind, but it is precisely because of that kindness that he believes he can change the world's definition of justice.</p>
 
@@ -488,7 +488,7 @@ Izuna leads the Deavoric group in the shadows. Even though the world knows they 
 <p><i>"Demons can become humans. And humans can also become demons."</i></p>
 
 <h3>Power, Ability, Stats:</h3>
-<p>Izuna possesses a speed that can reach 900,000 million light-years, and a kicking and punching force that can reach 3,000 tons.</p>
+<p>Izuna possesses a speed that can reach 900,000 million the speed of light, and a kicking and punching force that can reach 3,000 tons.</p>
 <p>zuna possesses an ability called <strong>Anti-Perception</strong>. It's a very dangerous illusion ability, as it doesn't just affect the target's imagination, but can also create a alternative reality. Izuna himself claimed that his illusions could deceive the gods. This was because his illusions were unpredictable, and the target would be unable to distinguish between illusion and reality. That's why this ability is called Anti-Perception, because it bypasses the duality between reality and illusion.
 
 Furthermore, Izuna is also extremely dangerous in combat. Coupled with his Anti-Perception abilities, he feels impossible to defeat. Or rather, his opponents never actually fight with Izuna...</p>
@@ -621,7 +621,7 @@ Realizing that their clan had become a ticking time bomb ready to destroy the wo
     <p>The world where humans and other living creatures reside. It is the primary and singular universe, complete with space, time, and life.</p>
     <li><h3>Field Dimension</h3></li>
     <p>An alternative dimension that can be created, though its nature is not directly connected to time or primary reality. It still falls within the scope of a three-dimensional world and can scale higher depending on the user's level of existence.</p>
-    <li><h3>Spirirt Realm</h3></li>
+    <li><h3>Spirit Realm</h3></li>
     <p>The realm where angels and demons dwell. Spacetime begins to differ from that of the human realm.</p>
     <li><h3>Afterdoom</h3></li>
     <p>A type of afterlife where the deceased enter either heaven or hell. At the same time, it serves as the native world for demons (hell) and angels (heaven).</p>
