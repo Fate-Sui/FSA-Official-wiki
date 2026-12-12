@@ -239,7 +239,7 @@ Natsugo later met Jezz. After Jezz explained what had happened, Natsugo was inst
 
 <p>Natsugo went through difficult times because he was part of the Soul Association while still having to work as a police officer. He even reached his lowest point in life, which made him almost give up on the ideology of justice that Wataru had passed down to him. Yet, Natsugo kept bouncing back; with encouragement from his friends and mentor, he proved that even if he falls, as long as he has hands and feet, and as long as Natsugo has hope, he will rise again.
 
-His journey continued until he finally met his other self, Marsha. As different individuals united by fate, Natsugo and Marshall would face every incoming threat together.
+His journey continued until he finally met his other self, Marsha. As different individuals united by fate, Natsugo and Marsha would face every incoming threat together.
 
 Compared to Marsha, who inherited Azathoth's essence of death, Natsugo inherited Azathoth's demonic essence, and this affects their fighting styles. Natsugo tends to rely more on physical prowess and brute force attacks. Though he occasionally uses his revolver, the key to his fighting style lies in physical strength and a head-on approach. And compared to Marsha, who has a cold personality, Natsugo is much more open, cheerful, and comes across as somewhat unstable. He is indeed too kind, but it is precisely because of that kindness that he believes he can change the world's definition of justice.</p>
 
