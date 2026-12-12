@@ -101,7 +101,7 @@
     const profile = el('div', 'profile');
     const info = el('div');
     info.append(list ? table : el('p', '', 'Not available.'));
-    profile.append(info, frame('full', `images/${c.id}-full.png`, c.name + ' full body', 'Gambar menyusul'));
+    profile.append(info, frame('full', `images/${c.id}-full.png`, c.name + ' full body', 'Empty picture'));
 
     // Sisanya: biografi, kutipan, dan kekuatan
     const rest = nodes.filter(n =>
