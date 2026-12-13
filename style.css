@@ -106,8 +106,7 @@ ul { list-style: none; padding: 0; }
 table { width: 100%; border-collapse: collapse; text-align: left; }
 th, td { padding: 10px 8px; border-bottom: 1px solid #f0eff4; vertical-align: top; }
 th { width: 40%; font-weight: 600; }
-.full { min-height: 420px; border-radius: 12px; }
-.full img { object-fit: contain; max-height: 640px; }
+.full { aspect-ratio: 1 / 1; border-radius: 12px; }
 .back { display: inline-block; margin-top: 24px; color: var(--demon); }
 [hidden] { display: none !important; }
 
