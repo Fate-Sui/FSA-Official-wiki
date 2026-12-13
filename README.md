@@ -547,7 +547,9 @@ Tartarus can sever his arms to extend them, which remain connected by a string. 
 
 Tartarus may not seem to possess any great power that could shake the world. But its existence raises a huge question mark about all the universal aspects that have supported the entire universe. 
 
-Death, the end, life, the beginning. Tartarus is not bound by those dualities. It has its own fundamental qualities, which no one can ever know.</p>
+<p>According to Gatos's confessions and observations during his fight against Tartarus, he concluded that Tartarus' Anti-Verse could eliminate energy-based attacks; its existence was completely foreign to dimensional scales. Abilities like reality warping couldn't affect things; even the ability to manipulate or destroy laws didn't work. Including concept manipulation, spacetime manipulation and history. Anti-Verse makes Tartarus invulnerable in many aspects. Both fundamental and abstract aspects.
+The only ability that can influence the Anti-Verse is the ability to manipulate the plot/narrative. Gatos has proven this with his ability, <strong>Verzerrung der Erzählwelt</strong>. A forbidden ability that can manipulate narrative. However, this ability still doesn't fully work, as it only creates a very short and narrow gap. Before the Anti-Verse recovers.</p>
+<p>Death, the end, life, the beginning. Tartarus is not bound by those dualities. It has its own fundamental qualities, which no one can ever know.</p>
 </section>
 
 <section id="rikka">
