@@ -69,7 +69,7 @@
         const card = el('a', 'card');
         card.href = '#' + c.id;
         card.append(
-          frame('', `images/${c.id}.jpg`, c.name, c.name[0]),
+          frame('', `images/${c.id}.png`, c.name, c.name[0]),
           el('span', '', c.name)
         );
         grid.append(card);
