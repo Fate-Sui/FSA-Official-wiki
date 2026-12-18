@@ -117,3 +117,13 @@ th { width: 40%; font-weight: 600; }
 @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; width: 100%; }
+.footer {
+    padding: 24px 16px;
+    border-top: 3px solid;
+    border-image: linear-gradient(90deg, var(--angel), var(--demon)) 1;
+    font-size: 14px;
+    color: #77737f;
+}
