@@ -115,7 +115,9 @@
   });
 
   main.append(home, ...Object.values(pages));
-  document.body.replaceChildren(nav, main);
+ const footer = el('footer', 'footer',
+  `© ${new Date().getFullYear()} Fade; Soul Apocalypse. All rights reserved.`);
+document.body.replaceChildren(nav, main, footer);
 
   // Pindah halaman sesuai alamat (#marsha, #history, dst.)
   const route = () => {
