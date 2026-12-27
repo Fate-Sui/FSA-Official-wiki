@@ -56,8 +56,6 @@
     const block = el('section', 'block');
     block.id = id;
     block.append(...(groups[id] || []));
-    
-    }
                
     if (id === 'characters') {
       const oldTitle = block.querySelector('h2');
