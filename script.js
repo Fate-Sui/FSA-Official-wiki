@@ -116,7 +116,7 @@
 const banner = el('picture', 'banner');
 banner.innerHTML =
   '<source media="(max-width: 700px)" srcset="images/header-hp.png">' +
-  '<img src="images/header.jpeg" alt="Fade; Soul Apocalypse">';
+  '<img src="images/header.jpg" alt="Fade; Soul Apocalypse">';
 document.body.replaceChildren(nav, banner, main, footer);
 
   // Pindah halaman sesuai alamat (#marsha, #history, dst.)
