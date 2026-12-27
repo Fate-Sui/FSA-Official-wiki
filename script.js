@@ -56,11 +56,9 @@
     const block = el('section', 'block');
     block.id = id;
     block.append(...(groups[id] || []));
-    if (id === 'home' && !block.querySelector('h1')) {
-      const title = el('h1', '', 'Fade; Soul Apocalypse');
-      const logo = block.querySelector('img');
-      logo ? logo.after(title) : block.prepend(title);
+    
     }
+               
     if (id === 'characters') {
       const oldTitle = block.querySelector('h2');
       if (oldTitle) oldTitle.replaceWith(el('h1', '', 'Characters'));
