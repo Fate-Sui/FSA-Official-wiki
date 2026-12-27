@@ -151,3 +151,6 @@ ul.plain {
 @media (prefers-reduced-motion: reduce) {
     .banner img { animation: none; }
 }
+@media (max-width: 700px) {
+    .banner img { height: auto; aspect-ratio: 3 / 2; }
+}
