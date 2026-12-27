@@ -124,6 +124,7 @@ document.body.replaceChildren(nav, banner, main, footer);
     const id = slug(decodeURIComponent(location.hash.slice(1))) || 'home';
     const isChar = Object.hasOwn(pages, id);
     home.hidden = isChar;
+    banner.hidden = isChar;
     Object.entries(pages).forEach(([k, p]) => p.hidden = k !== id);
     [...nav.children].forEach(a =>
       a.classList.toggle('active', a.hash === '#' + (isChar ? 'characters' : id)));
