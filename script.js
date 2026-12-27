@@ -117,7 +117,11 @@
   main.append(home, ...Object.values(pages));
  const footer = el('footer', 'footer',
   `© ${new Date().getFullYear()} Fade; Soul Apocalypse. All rights reserved.`);
-document.body.replaceChildren(nav, main, footer);
+const banner = el('picture', 'banner');
+banner.innerHTML =
+  '<source media="(max-width: 700px)" srcset="images/header-hp.png">' +
+  '<img src="images/header.jpeg" alt="Fade; Soul Apocalypse">';
+document.body.replaceChildren(nav, banner, main, footer);
 
   // Pindah halaman sesuai alamat (#marsha, #history, dst.)
   const route = () => {
